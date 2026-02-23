@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Animated Website with Login</title>
+
+    <style>
+        /* Background animation */
+        body {
+            background-color: lightblue;
+            font-family: Arial;
+            animation: fadeIn 2s ease-in;
+        }
+
+        /* Fade in animation */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Heading animation */
+        h1 {
+            color: darkblue;
+            animation: slideDown 1.5s ease-out;
+        }
+
+        @keyframes slideDown {
+            from {
+                transform: translateY(-50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        /* Login form box animation */
+        form {
+            background-color: white;
+            padding: 20px;
+            width: 250px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px gray;
+            animation: zoomIn 1.5s ease;
+        }
+
+        @keyframes zoomIn {
+            from {
+                transform: scale(0.5);
+                opacity: 0;
+            }
+            to {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        /* Input styling */
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 8px;
+            margin: 5px 0;
+            border-radius: 5px;
+            border: 1px solid gray;
+        }
+
+        /* Button animation */
+        input[type="submit"],
+        input[type="reset"] {
+            padding: 8px 15px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+            background-color: darkblue;
+            color: white;
+            cursor: pointer;
+            transition: transform 0.3s, background-color 0.3s;
+        }
+
+        /* Hover animation */
+        input[type="submit"]:hover,
+        input[type="reset"]:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <h1>Welcome to My Website</h1>
+
+    <p>This website is created using HTML with animations.</p>
+
+    <h2>About Me</h2>
+    <p>I am learning HTML step-by-step.</p>
+
+    <h2>My Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>Python</li>
+    </ul>
+
+    <hr>
+
+    <h2>Login Form</h2>
+
+    <form>
+        <label>Username:</label>
+        <input type="text" placeholder="Enter username" required>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <input type="submit" value="Login">
+        <input type="reset" value="Clear">
+    </form>
+
+</body>
+</html>
